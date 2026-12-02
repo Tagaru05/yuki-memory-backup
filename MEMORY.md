@@ -24,6 +24,7 @@
   - ゆきモチーフ 24個（未申請）— files: ~/workspace/your_files/yuki-line-stamps/
   - ウリ坊の絵文字（LINE絵文字・静止画40個）https://creator.line.me/my/XS79XwMiazPe6TN7/emoji/920914 （2026-11-30審査リクエスト送信済み、審査待ち）
   - ふわふわゆきの絵文字（LINE絵文字・静止画40個、ゆき本人デザイン）https://creator.line.me/my/XS79XwMiazPe6TN7/emoji/921013 （2026-11-30審査リクエスト送信済み、審査待ち）
+  - ウリ坊のもっと伝わる絵文字（LINE絵文字・静止画40個）https://creator.line.me/my/XS79XwMiazPe6TN7/emoji/927952 （2026-12-02審査リクエスト送信済み、審査待ち）
 
 - 「LINEスタンプを作って」では標準フローを最後まで進める（approved 2026-11-06; 手順は line_stamp_fastest skill）。Creators Marketのログインは本人が行い、パスワードは聞かない。「審査をリクエスト」直前で必ず止め、タイトル・価格・説明文・タグを見せて本人のOK後に送信する。
 
