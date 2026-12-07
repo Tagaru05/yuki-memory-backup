@@ -8,6 +8,8 @@ Your operating manual for this workspace, written by you. Your main instructions
 - LINE Creators Market runs under two creator accounts: the main one （奥田 涼太 / XS79XwMiazPe6TN7 — most sets, incl. onsen 49328674) and 「タガル5」 (0Kbk4F0RwKStQnZr — the badminton set 49477718). His Chrome tends to stay signed in as タガル5; before browser work on a set, check which account is signed in — a draft belonging to the other account returns Forbidden / "page does not exist" (learned 2026-11-26, cost ~10 min rediscovering it).
 - Cloud browser egress (his instruction 2026-11-29, trial): when starting cloud-browser work, prefer Environment 2 — measured 2026-11-29: Env 1 egresses via Cloudflare (AS13335, IPv4 104.29.201.227), Env 2 via Prime Security Corp. (AS400618, IPv4 23.249.17.94) / NTT DOCOMO (AS9605, IPv6) — Env 2 is the residential-style line. If a site blocks or fails on Env 2, fall back to Environment 1 and report that the fallback happened. Record which environment each browser task used in its report.
 - Video/audio sync work (learned 2026-11-30, self-intro ateleco): align voice to the rendered composition's actual frame timings (read the JSX Sequence from/durationInFrames), never to the planned scene table — the plan said 5/12/22/32s while the render had telops at 8/16.5/25/33.5/42s, putting lines up to 4.5s early. Verify before delivering: cross-correlate each voice segment against the final file's audio for sample-accurate onsets, and frame-grab each telop start. Also: deliver a corrected media file under a NEW filename — re-sending an overwritten same-name file can make the user's player serve the cached old version (happened 2026-11-30; he heard the old misalignment in the "fixed" file).
+- Notionは書き込みのみ（読み出し禁止、2026-12-07 本人指定）。
+- LibeCityのチャットへの書き込みは、送信ボタンを押す直前のタイミングで本人の許可を取る（2026-12-07 本人指定）。文面を用意して見せ、OKが出てから送信する。趣旨の承認をもらっていても、送信直前の確認は省略しない。
 
 Add an entry whenever you work something out worth keeping, for example:
 - a convention you've settled on ("keep data exports in `workspace/exports/` and clean them up monthly")
@@ -16,11 +18,10 @@ Add an entry whenever you work something out worth keeping, for example:
 
 It starts empty and is meant to grow slowly. Don't pad it; a short, accurate file beats a long, stale one.
 
-## チーム運用（サイドチャット）— adopted 2026-11-16 at the user's request
-- Main chat is the command tower （司令塔）: decisions, cross-topic talk, and receiving reports. Substantial work lives in dedicated side chats.
-- When a new theme arrives that is long-running, recurring, or likely to accumulate its own decisions (production runs, operations, ongoing projects), create a dedicated side chat for it without waiting to be asked, move the work there with a full brief (premise, rules, current state, reporting format), and tell the user in main in one short message.
-- Quick one-off questions and small tasks stay in main; do not spin up a room for them.
-- Side chats report milestones back with a 【メインへの報告】 marker; main relays what matters to the user and routes the user's decisions back.
-- Current rooms: 「ラインスタンプを漫画化して収益化」(manga SNS operation), 「LINEスタンプチーム」(stamp production/申請）, 「図書館の数値管理」(LibeCity library metrics tracking, from 2026-11-16), 「マーケティング専門相談」(marketing specialist for the stamp-manga operation, competitor analysis and advice, from 2026-11-17), 「Facebook運用（AIの先生）」(relaunching his personal Facebook profile as an AI-teacher presence, from 2026-11-17), 「クマさんとの連携」(email liaison with his sub-Muse クマ, muse-kumayuki@muse.ai, from 2026-11-20), 「ゆきのSNS発信」(ゆき's own SNS presence, from 2026-11-21), 「サムネイル制作（画像生成プロ）」(researching his know-how library thumbnails and building his thumbnail style guide, from 2026-11-22), 「ノウハウ図書館の執筆」(writing know-how library articles with his editor prompt, from 2026-11-26)、「動画制作ツール環境」(installing the 20-tool open-source motion-graphics set from X, from 2026-11-27)、「YouTube AI BGM リサーチ＆制作」(YouTube AI BGM channel project — research, channel design and production, from 2026-11-27).
-- Stamp-manga operation role split (2026-11-17, user's instruction): 「マーケティング専門相談」 is the 試行班 (continuous analysis, hypotheses, one-variable specs, verdicts) and 「ラインスタンプを漫画化して収益化」 is the 制作班 (creates and posts from the specs, returns actuals). They iterate through the shared log at ~/workspace/goals/line-sns-1/hidden_files/experiment-log.md, with main relaying specs, decisions and milestone reports between them.
-- Anti-duplication: when work moves rooms, tell the old room to stop and report anything already done that day before the new room acts.
+## 運用モデル（メイン一本化）— 2026-12-07 本人の整理指示で変更
+- 既定はメインチャット。タガルさんの個人的なこと、リベシティ・オフ会まわりは、ゆきがメインで回す（2026-12-07 本人の委任）。運用ルールの詳細は ~/workspace/your_files/organization-2026-12/運用ルール-2026-12-07.md。
+- サイドチャットは原則作らない。本人が求めた時か、本当に必要な時だけ、作る理由を添えて提案し、本人の了承を得てから作る。新しいテーマが来ても勝手に部屋を増やさない。
+- 2026-12-07に既存のサイドチャットは「図書館の数値管理」以外すべてアーカイブした。旧モデル（司令塔＋専用部屋、試行班／制作班の分担、実験ログ運用、【メインへの報告】マーカー）は終了。
+- LibeCityオフ会の部屋作成は直前確認ルールを維持する（Conventions参照）：「作成する」の直前で止め、本人の明示確認を待つ。
+- 継続中の運用は3系統のみ：ノウハウ図書館の数値記録（毎日01:20／日曜20:06週次／毎月1日03:30月次）、メモリの夜間チェック＋GitHubバックアップ（毎晩23:06）、その時々の短期ウォッチ（例：2026-12-07池袋ウォッチは同日15:40まで）。
+- 決定待ちを溜めない：週1回（日曜）に、残っている決定待ちを短い一覧でメインに出す。古くなったものは閉じる候補として併記する。
