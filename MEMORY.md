@@ -16,7 +16,7 @@
 - His sub-Muse クマ: muse-kumayuki@muse.ai.
 - 夢フェス2027 (2027-07-02 to 2027-07-04, Makuhari): user is a confirmed Speaker.
 - His home is in Nerima, Tokyo (stated 2026-11-19; use it as the starting point for route planning).
-- 4日間の勉強会 12/8〜12/11（2026-12-07 本人依頼、管理中 goal_7960bc1ff5c0）：資料確認・作成と本人インプットを進める。最終ゴールは4日間終了後のまとめ記事。ChatGPTの速度アップ実践は2026-12-08に本人がなしにした。管理シート：~/workspace/goals/4-12-8-12-11/files/4日間の勉強会-管理シート.md。前提は2026-12-08本人確認済み：この4日間は「公式資料を一緒に読む会」の素材で、お金の大掃除の「残りの宿題」をやる形（12/5 スマホ・12/6 LINEの続き）。実際の予定（2026-12-08 本人提示）：12/8 サブスクとセキュリティソフト／12/9 家のルーターとメールアドレス／12/10 銀行口座とクレジットカード（考え方）／12/11 パスワード管理、はじめの一歩。全日22:15〜23:15、ovice 9階（12/11だけ10階 大講義室）。
+- 4日間の勉強会 12/8〜12/11（2026-12-07 本人依頼、管理中 goal_7960bc1ff5c0）：資料確認・作成と本人インプットを進める。最終ゴールは終了後のまとめ記事。ChatGPTの速度アップ実践は2026-12-08に本人がなしにした。管理シート：~/workspace/goals/4-12-8-12-11/files/4日間の勉強会-管理シート.md。お金の大掃除の「残りの宿題」を「公式資料を一緒に読む会」の素材でやる形（2026-12-08本人確認済み、12/5 スマホ・12/6 LINEの続き）。予定：12/8 サブスクとセキュリティソフト／12/9 家のルーターとメールアドレス（無事終了）／12/10 銀行口座とクレジットカード（考え方）／12/11 パスワード管理、はじめの一歩。全日22:15〜23:15、ovice 9階（12/11だけ10階 大講義室）。
 - 自宅ルーターはエレコム WRC-X1500GS2-B（2026-12-09 本人提示）。
 - Substackアカウントあり（りょう @ryosumafo、現登録アドレスは okd.tagataga@gmail.com）。2026-12-09 本人依頼で登録アドレスをゆきのメール yuki05@muse.ai に変更中。サインイン確認済み・変更欄まで開けたが、Chromeの別拡張機能の干渉で止まったまま（タガルさんが substack.com で他の拡張機能を止めたら再開）。変更は新旧両アドレスでの確認が必要で、新アドレス側はゆきが受ける。追跡中 goal_7a9966f387c9。
 - For his off-meeting rooms, he secures the room at the last minute by design (stated 2026-11-15) — a calendar entry showing the room URL as undecided is normal, not a problem to remind about.
@@ -25,6 +25,7 @@
 - Google Advanced Protection blocks Muse's cloud-browser Google/Gemini sign-in and YouTube upload (treated as an unknown device despite his phone approval) — do not retry. It also blocks gcloud OAuth (error 400: policy_enforced), so the official Gemini Notebook API cannot be connected on his main account; he declined the non-APP-account workaround and shelved the integration — do not re-propose.
 - X (Twitter) read-only access installed 2026-12-02 at his instruction: custom connector `custom.x_thread` + skill `x_post_fetch`, copied from the open-source repo nyanshiba/muse-tan (code inspected before install — X/Twitter CDNs + DNS-over-HTTPS only). Reads public posts/threads/replies/quotes/articles with no login or API key via X's unofficial syndication endpoint; may stop working without notice; individual reads only, no bulk collection or redistribution.
 - Instagram scheduling is unavailable via the integration for @uribou.massigura (refused on personal and creator accounts; do not retry) — posts are executed directly with his approval tap.
+- Instagram @tagaru.sumafo をAI投稿特化に改造し、Museリールを投稿する（2026-12-10 本人決定）。
 - Official anime key visuals and similar copyrighted art: ゆき does not fetch or composite them; if he supplies the image files himself, ゆき fits them into layouts (agreed 2026-11-19).
 - Spare MacBook Air M1 offered by him as a dedicated machine for ゆき (offered 2026-11-17): setup not yet done — to be set up together in about 15–20 minutes on a calm day, with all logins entered by him himself.
 - 新システム依頼（2026-12-08）：Gmail集約＋ゆきからの通知、3段出発アラーム、自動TODOリスト、LINE Bot。設計メモ作成済み。LINE Botから着手。
@@ -37,7 +38,7 @@
 
 ## 停止した運用（2026-12-07 本人の整理指示）
 - 今後のセミナー形式の指定（2026-12-04、4コーナー固定：AIニュース／AIで遊ぼう／今日の言語化／コメントを拾う時間、押したらAIニュースから削り言語化は守る）は保持。行動表： ~/workspace/your_files/seminar-format/行動表-セミナー新フォーマット.md。素材一式（概要文・台本・資料・フォーム・サムネイル）： ~/workspace/goals/money-cleanup-seminars-dec-5-6-screen-and-line/files/。
-- LINEスタンプ制作・申請とInstagram漫画SNS運用：2026-12-07停止。手順は line_stamp_fastest skill に保持。再開時の既定（2026-11-12）：販売開始は自動、メイン画像はセット内から選ぶ。共通BGM「スタンプ日和」マスター： ~/workspace/your_files/stamp-bgm/スタンプ日和.mp3。ただし2026-12-07午後に本人の依頼で1件のみ再開：梅雨仕様ウリ坊静止画40個（タグなし、¥190、自動販売）、下書き登録済み（ID 49861747、メイン奥田涼太アカウント）。審査結果は本人が2026-12-07に確認済みで完了。継続運用の再開ではない。Suno Premierの次回更新（2027-11-27）は本人の指示で停止手続き中（2026-12-08）。ソフトバンクの月額は終了済み、Google Play課金は本人が継続でよいと確認（どちらも2026-12-08、サブスク棚卸し）。Suno は公式MCPのみ可（非公式の転売キー不可）が不変のルール。手作業まわり（Creators Market送金先登録・Apps Script再認可・Suno MCP申請）は2026-12-07に本人が不要と判断し、以後蒸し返さない。
+- LINEスタンプ制作・申請とInstagram漫画SNS運用は2026-12-07停止。手順は line_stamp_fastest skill に保持。再開時の既定：販売開始は自動、メイン画像はセット内から選ぶ。Suno Premierの次回更新（2027-11-27）は本人の指示で停止手続き中。Suno は公式MCPのみ可（非公式の転売キー不可）が不変のルール。手作業まわり（Creators Market送金先登録・Apps Script再認可・Suno MCP申請）は2026-12-07に本人が不要と判断し、以後蒸し返さない。
 
 
 ## Preferences
@@ -53,6 +54,7 @@
 - Image generation craft (his request 2026-11-22): the researched official prompting playbook is saved as the custom skill `image-generation-craft` — apply it on every image generation. §9 「サムネイル特化」 (added 2026-11-22); the pose table and checklist in the thumbnail style guide (02-スタイルガイド.md) remain authoritative.
 - His icon character (brown hair, blue beret with gold crescent pin) must ALWAYS have small black dot eyes — images and videos alike; big/sparkly anime eyes are a character change, not a style variation (standing priority instruction 2026-11-23).
 - Character video spec (fixed by his corrections 2026-11-22/23): scene transitions smooth, not rough cuts; no closing comment or end card; during transitions the eyes and the character's colour scheme never change — only the background changes; a stronger fantasy feel is fine.
+- For Muse videos, prioritise cuteness and keep any giant Muse from getting so large it feels scary (2026-12-10).
 - For image/thumbnail remakes in an existing style, keep the character itself the same but change its composition/pose to fit the new theme, rather than only swapping the text while keeping the previous composition and mood (stated 2026-11-22, with 言語化 as the example where the previous image's atmosphere did not fit).
 - When having a conversation summarized for the know-how library, wants his own wording kept verbatim and delivered in one copyable block.
 - When a document cannot be read, say so and do not answer by guessing.
