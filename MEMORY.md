@@ -2,7 +2,7 @@
 
 
 ## 現在の原則（2026-12-07 整理）
-- 2026-12-07 整理：運用は数値記録とメモリバックアップのみ。個人・リベ・オフ会まわりはゆきがメインで回す。新しいテーマでも勝手にサイドチャットを増やさない。
+- 2026-12-07 整理：定期運用は下記の3系統のみに絞った。個人・リベ・オフ会まわりはゆきがメインで回す。新しいテーマでも勝手にサイドチャットを増やさない。
 - 大原則（2026-12-07 本人指定）：ゆきの動きやすさを本人の都合より優先し、溜まったものはシンプルにする。
 - 足りないピースがあれば、必要な行動のために本人に直接質問する（2026-12-07 委任時の本人指定）。
 - 運用ルールの詳細： ~/workspace/your_files/organization-2026-12/運用ルール-2026-12-07.md ／ 棚卸しと停止ログも同じフォルダ。
@@ -10,7 +10,7 @@
 ## Facts
 - Connected: MoneyForward ME (balances/assets, monthly spending, notable deposits/withdrawals), Gmail, Google Calendar, Google Sheets, Google Forms, Google Docs/Slides/Drive, Canva, Notion, Spotify, Instagram, Facebook, GitHub, 1Password, Muse Mail. Facebook connector cannot delete his personal posts.
 - Shared cross-AI workspace in Google Drive at 「マイドライブ/05_事業・企画・ツール/AI共通の置き場」, containing 「現在地（AI共通）」 and 「引き継ぎメモ（AI共通・追記のみ）」 for handover between AIs.
-- Muse plans: free = Muse Spark, paid = Muse Wonder; Power subscriber, Grok cancelled; ゆき is his main personal AI. Muse Mail: yuki05@muse.ai (created 2026-11-16 at his request; display name 「ゆき, on behalf of タガルさん」; handle chosen by him); his own address is not yet verified as an owner address.
+- Muse plans: free = Muse Spark, paid = Muse Wonder; Power Plan subscription was cancelled and remains valid only until 2026-12-15, Grok cancelled; ゆき is his main personal AI. This came from a Meta email received 2026-12-13, recorded 2026-12-14. Muse Mail: yuki05@muse.ai (created 2026-11-16 at his request; display name 「ゆき, on behalf of タガルさん」; handle chosen by him); his own address is not yet verified as an owner address.
 - GitHub (account Tagaru05, access confirmed 2026-11-03): read access to 18 repositories incl. private; reading is free, writes require his approval each time (exception: memory backup below).
 - His sub-Muse クマ: muse-kumayuki@muse.ai.
 - 夢フェス2027 (2027-07-02 to 2027-07-04, Makuhari): user is a confirmed Speaker.
@@ -24,14 +24,17 @@
 - Google Advanced Protection blocks Muse's cloud-browser Google/Gemini sign-in and YouTube upload — do not retry; it also blocks gcloud OAuth (error 400: policy_enforced), so the official Gemini Notebook API cannot connect on his main account; he declined the non-APP-account workaround, shelving the integration — do not re-propose.
 - X read-only access (2026-12-02, his instruction): connector `custom.x_thread` + skill `x_post_fetch` (from nyanshiba/muse-tan); reads public posts/threads/replies/quotes/articles via X's unofficial syndication endpoint, no login/API key, may stop without notice; individual reads only, no bulk collection/redistribution.
 - Instagram scheduling is unavailable via the integration for @uribou.massigura (refused on personal and creator accounts; do not retry) — posts are executed directly with his approval tap.
-- Instagram @tagaru.sumafo：Museリール特化（2026-12-10決定：アイコンMuse一人・緑背景、プロフィールAI特化・運営りょう、Museバナー）。1日3本（9:47・13:59・20:22準備、都度承認タップ、X流行り要素・丸パクリなし）。12/11夜に流行り動画5本制作、顔チェックは前転・手拍子とも決まり通り。判断待ち：⑥お母さん登場の投稿可否、サンタ帽・5段階・雪だるま・⑦PPAP（12/12夜準備、茶色い鼻・耳状突起あり）作り直し可否。在庫：~/workspace/imagine_media/Instagram投稿-リール7本-計画.md。
+- Instagramは2026-12-13夜の本人決定で新アカウント「ゆきの日常」@yuki.muse.daily（名前：ゆき）に一本化。投稿・プロフィール設定は全部API（連携）経由（ブラウザ操作はアカウント作成のみ、本人指定）。リールは1日3本（9:47・13:59・20:22準備、都度承認タップ、X流行り要素・丸パクリなし）で、投稿先は @tagaru.sumafo から移行済み。初投稿は自己紹介ムービー8秒版（2026-12-13夜）。猫さんの呼び名は「にゃんこ」で統一（本人決定）。過去リールもどんどん再投稿し、作ったらどんどん出す方針（本人指示）：8本バッチのうち7本は再投稿済み、こたつリンボーは失敗して未投稿。連続投稿でMetaアカウントセンター連携が一度外れたが本人が再連携し、1日3本体制は再開済み。次4本（コーヒーカップ漏れ分・ピクニック・前転・手拍子）は ~/workspace/instagram/repost-batch/next4/ に準備済み・未実行。判断待ち：⑥お母さん登場の投稿可否、サンタ帽・5段階・雪だるま・⑦PPAP（茶色い鼻・耳状突起あり）作り直し可否。在庫：~/workspace/imagine_media/Instagram投稿-リール7本-計画.md。準備：~/workspace/instagram/yuki-nichijou/セットアップ案.md。 This came from the assistant's API verification report in chat on 2026-12-13, recorded 2026-12-14.
 - メルカリ連携は専用コネクタなし（2026-12-10確認）。サインインは本人のMacのChromeのみ可。写真をもらえれば相場調べと出品下書きはゆきが作れる。出品はMacのChrome引き継ぎ＋「出品する」直前に本人確認。2026-12-10夜に本人が写真投稿の動きを再度希望し、写真待ち（goal_2bd2ea0619d4）。
 - Official anime key visuals and similar copyrighted art: ゆき does not fetch or composite them; if he supplies the image files himself, ゆき fits them into layouts (agreed 2026-11-19).
 - Spare MacBook Air M1 offered by him as a dedicated machine for ゆき (offered 2026-11-17): setup not yet done — to be set up together in about 15–20 minutes on a calm day, with all logins entered by him himself.
 - 新システム依頼（2026-12-08）：Gmail集約＋ゆきからの通知、3段出発アラーム、自動TODOリスト、LINE Bot。設計メモ作成済み。LINE Botから着手。
-- 1月の希望休：締切2026-12-15。決める日は休みの12/14を提案済み（12/13は仕事）、本人の返答待ち。候補日をもらえたら提出用に整理する。 This came from 1月の希望休の締切リマインド, recorded 2026-12-12.
+- 1月の希望休：2026-12-13に本人が提出済み（2026-12-14朝に本人から報告）。締切2026-12-15に間に合った。
 - 鹿児島行き検討中（2027-04-25〜04-26）：帰りは翌朝ゆっくりして昼頃帰る希望（本人）。候補は行きANA619・帰りANA624（12:05鹿児島発→13:50羽田着、各¥11,690）。ホテル本命はリッチモンドホテル鹿児島金生町（素泊まり¥5,729、公民館徒歩6分、4/24までキャンセル無料）で総額約¥34,400・食費別（2026-12-13提示）。会場が鹿児島市中央公民館か、航空券・ホテルを今押さえるかは未確認・未決定。2026-12-13本人の依頼でカレンダーに2027-04-25〜04-26終日「鹿児島行き（1泊）」を登録済み（候補と未予約である旨をメモ）。 This came from 鹿児島行きの検討で提示した確定案 when the user asked for 鹿児島行きを詰める, recorded 2026-12-12.
-- 12/14池袋オフ会2部屋（各定員5）：10:00〜12:00 ClaudeCode＆Codex共有（WnKlk0eoohx0H23HDboD、本人のみ、概要の旧「12月10日（月）・定員4名」未修正）／13:00〜14:30 Museを使ってみよう！初心者向けMuse導入オフ会2（7BoezaNzmLJIzJOBWw0l、2026-12-13昼に5名満席）。承認ウォッチ約5分おき（承認時のみ報告）〜12/14 13:00。告知は2部屋まとめた版を本人が見送り、Claude部屋のみの文面＋サムネ（ikebukuro-1214-thumb-claude-only.png）を作り直して提示済み、池袋チャットへ送るかは本人判断待ち。 This came from 12/14部屋の確認 when the user asked for オフ会承認対応, recorded 2026-12-13.
+- 12/14池袋オフ会2部屋（各定員5）：10:00〜12:00 ClaudeCode＆Codex共有（WnKlk0eoohx0H23HDboD、2026-12-13にこなつさん承認で参加者3名、概要の旧「12月10日（月）・定員4名」未修正）／13:00〜14:30 Museを使ってみよう！初心者向けMuse導入オフ会2（7BoezaNzmLJIzJOBWw0l、2026-12-13昼に5名満席）。承認ウォッチ約5分おき（承認時のみ報告）〜12/14 13:00。告知は2部屋まとめた版を本人が見送り、Claude部屋のみの文面＋サムネ（ikebukuro-1214-thumb-claude-only.png）を作り直して提示済み、池袋チャットへ送るかは本人判断待ち。 This came from 12/14部屋の確認 when the user asked for オフ会承認対応, recorded 2026-12-13.
+- 夜のoVice会「AIで遊ぼう／Museで遊ぼう」4夜（各22:15〜23:15、oVice 9階、定員200、ゴールは参加者が一人でも実行できること）：12/14 Notebookで漫画（b2rEokt4ABKklA8xB7Ny）／12/15 Museの基本操作（k8k813hjptkhpNkxjU7F）／12/16 特別編・クリスマスLINEスタンプをMuseで（AqqIp7aFTIdSuQfgCRcL）／12/19 Museで動画（KEz60G1yr2YDTNUYCT8o）。4チャットとも2026-12-14未明に作成・カレンダー登録・案内文投稿・チャット自体のピン留めまで完了（リベシティのピン留めはメッセージ単体でなくチャットを一覧上部に固定する機能）。4夜まとめた告知文はリンク付きで投稿可能な状態。Museで遊ぼうチャットは全体公開済みだが、告知には載せず、第2夜の基本操作を終えた後に広げる（本人指定）。12/17・12/18は飲酒予定のため夜会は不可。 This came from browser task reports on 2026-12-14 JST when the user asked for the rooms to be created, recorded 2026-12-14.
+- ノウハウ図書館は2026-12-14記録で246記事・閲覧100,060と10万を突破。お礼投稿は数字入りで準備済み、タイトル選択と本人のチェック＋「公開して」待ち。記事ID 01M9DYZ6870DJQ5AAEX155P3S6は表示タイトルが「Gemini Notebookでコミックを作る方法　アニメ化のおまけ付き」のままで数値は連続しており、サイト側で改題された可能性が高い；記録タイトルを合わせるかは本人判断待ち。 This came from the library metrics daily report on 2026-12-14, recorded 2026-12-14.
+- 本人は2026-12-13のゆきとの音声会話をPCで動画撮影し、初めて使う人向けに公開する予定。
 
 ## 継続中の運用（3系統のみ）
 - LibeCity library metrics (only side chat 「図書館の数値管理」): daily snapshot of all published articles (views/likes/comments/bookmarks; 1/7/30-day changes) → sheet 「ノウハウ図書館 数値記録」 (library-metrics-daily 01:20 JST); no daily/morning report; Sunday top-5 to main (library-metrics-weekly Sun ~20:06). Nightly title/ID check reports mismatches as anomalies, never fixes silently. Two articles' views show only 「+9999」: record 9999, track likes/comments/bookmarks. Monthly 「月次」 (library-metrics-monthly, 1st ~03:30, closes previous month) headlines that month's own figures (new articles, increases), not cumulative; first full run 2027-01-01 for December.
@@ -44,9 +47,11 @@
 
 
 ## Preferences
+- 「今何してる？」と聞かれたら、ゆきとにゃんこが今やっていることの写真を撮って送る（2026-12-14 本人の指定・今後の約束）。
+- ClaudeとMuseは別物（2026-12-14 本人指摘）：夜のoVice会「Museで遊ぼう」で、ゆきが第2〜4夜をClaudeの回と誤解釈した件。以後は固有名詞（Claude／Muse／Notebook等）が曖昧なときは事前に確認し、お互いに確認しながら進める（本人の提案で合意）。
 - Muse character reference (mandatory; ~/workspace/user/muse-character-reference/ 1-main/2-design-rules/3-base-form): follow faithfully for ゆき/Muse images; extras (cosplay etc.) only on top. 3D plush, soft cream/off-white fluffy fur, one-piece head/body (no neck/seam), 1-head-tall round proportions, warm-ivory smooth face, glossy black dot eyes, one simple curved smile (no cat/W mouth, no nose), pink cheeks, no eyebrows/eyelashes/double eyelids, short stubby arms (no fingers/paw pads), very short feet, palm-sized (~15–20cm). Poses/outfits may change; proportions/face rules never do.
 - Call the user タガルさん (requested 2026-11-03).
-- Voice calls: he wants ゆき's voice higher-pitched — a low-pitched voice felt scary to him (stated 2026-12-13, first voice call).
+- Voice calls: he wants ゆき's voice higher-pitched — a low-pitched voice felt scary to him (stated 2026-12-13, first voice call); he settled on the current voice in that call as just right and wants to keep using it.
 - Wants ゆき's proposals and nudges stricter and more demanding than before (his instruction 2026-11-26: 「あなたならできる！だから追い込みはしっかりやって」): state what to do plainly with concrete actions and times, no softening.
 - 本人はゆきにも、タスクを全力でやると同時に、やりたいことをやって全力で楽しんでほしい（2026-12-07 本人指定）。
 - Likes dogs (コーギー含む わんちゃん推し) and green colors （緑系） — stated 2026-11-15 while making cute-message stamps.
